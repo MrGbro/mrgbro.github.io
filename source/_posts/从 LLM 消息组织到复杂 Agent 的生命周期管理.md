@@ -9,7 +9,7 @@ tags:
   - Agent
   - Context Engineering
 cover: /images/api-integration-architecture-cover.webp
-description: 本文旨在探讨 LLM 消息组织到复杂 Agent 的生命周期管理，确立一条清晰的认知主线：LLM 消息组织是 Agent 设计的基础->复杂 Agent 的设计是消息组织的延伸->生命周期管理是 Agent 设计的关键。
+description: 本文探讨 LLM 上下文消息组织到复杂 Agent 的生命周期管理。
 keywords: [LLM, Agent, Context Engineering]
 toc: true
 toc_number: true
